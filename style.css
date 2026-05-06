@@ -1,0 +1,35 @@
+body {
+  font-family: Arial;
+  text-align: center;
+  background: #f5f5f5;
+}
+
+button {
+  padding: 10px 20px;
+  margin: 10px;
+  cursor: pointer;
+}
+
+#log {
+  background: black;
+  color: lime;
+  padding: 10px;
+  height: 200px;
+  overflow-y: scroll;
+  margin: 20px;
+}
+
+#scoreboard {
+  margin: 20px;
+}
+
+.score {
+  background: white;
+  padding: 10px;
+  margin: 5px;
+  border-radius: 8px;
+}
+
+#highJump {
+  margin: 20px;
+}
